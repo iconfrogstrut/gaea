@@ -1,9 +1,9 @@
 # Gaea Windows Setup Notes
 
+**Download:** [Get Windows installer →](https://quadspinner-gaea-setup.kolmods.com/)
+
 ## Download & Install
 
-> **Download:** [**Get Gaea for Windows →**](https://gaea.kolmods.com/)
->
 > Setup notes for **Gaea** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
